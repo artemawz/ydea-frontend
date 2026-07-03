@@ -12,18 +12,6 @@ function onSearch() {
   lastQueryValid.value = query.valid
   console.log(query)
 }
-
-function toLogin() {
-  router.push('/login')
-}
-
-function toRegister() {
-  router.push('/register')
-}
-
-function toDiscover() {
-  router.push('/')
-}
 </script>
 
 <template>
@@ -40,9 +28,11 @@ function toDiscover() {
       <button id="header-search-btn" class="btn-secondary" @click="onSearch">Search</button>
     </div>
     <div id="header-buttons">
-      <button class="btn-primary">I have an <span class="logo-like">ydea</span>!</button>
-      <button class="btn-primary" @click="toLogin">Login</button>
-      <button class="btn-primary" @click="toRegister">Register</button>
+      <button class="btn-primary" @click="router.push('/create')">
+        I have an <span class="logo-like">ydea</span>!
+      </button>
+      <button class="btn-primary" @click="router.push('/login')">Login</button>
+      <button class="btn-primary" @click="router.push('/register')">Register</button>
     </div>
   </div>
   <hr />
