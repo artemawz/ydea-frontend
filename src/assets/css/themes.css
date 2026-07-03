@@ -1,0 +1,25 @@
+:root {
+  --bg: #0f0f0f;
+  --layer-auto: rgba(255, 255, 255, 0.04);
+  --layer-0: #1f1f1f;
+  --layer-1: #282828;
+  --text: white;
+  --btn-primary-bg: #1348da;
+  --btn-primary-text: white;
+  --btn-secondary-bg: var(--layer-auto);
+  --btn-secondary-text: white;
+  --btn-secondary-border: white;
+  --focus-outline: #053793;
+  --btn-primary-radius: 0.25rem;
+  --base-outline: 3px solid var(--layer-auto);
+  --link-color-base: #1348da;
+  --link-color-visited: #1348da;
+}
+
+/* html.light {} */
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: 'ibm-plex-sans';
+}

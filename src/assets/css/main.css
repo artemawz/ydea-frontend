@@ -1,0 +1,89 @@
+@import 'fonts.css';
+@import 'variables.css';
+@import 'themes.css';
+
+/* preventing accidental x- and y-overflow */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+button:hover {
+  cursor: pointer;
+}
+
+.btn-primary {
+  background-color: var(--btn-primary-bg);
+  color: var(--btn-primary-text);
+  border: 1px solid var(--btn-primary-bg);
+  border-radius: var(--btn-primary-radius);
+  padding: 0 1rem;
+  box-shadow: 0 -3px 0 var(--focus-outline) inset;
+}
+
+.btn-secondary {
+  background-color: var(--btn-secondary-bg);
+  color: var(--btn-secondary-text);
+  border: 1px solid var(--layer-auto);
+  border-radius: var(--btn-primary-radius);
+  padding: 0 1rem;
+}
+
+.btn-secondary:hover {
+  background-color: var(--layer-0);
+  border-color: var(--layer-0);
+}
+
+.btn-primary:hover {
+  background-color: var(--focus-outline);
+}
+
+input[type='text'] {
+  border: 2px solid var(--layer-auto);
+  border-radius: var(--btn-primary-radius);
+  background-color: var(--layer-auto);
+  text-align: center;
+  color: var(--text);
+}
+
+input[type='text'].invalid {
+  outline-color: #f05030 !important;
+}
+
+* {
+  outline-offset: 3px;
+}
+
+*:focus {
+  outline: 3px solid var(--focus-outline);
+}
+
+hr {
+  margin: 0;
+  width: 100%;
+  padding: none;
+  border: 1px solid var(--layer-auto);
+}
+
+a {
+  color: var(--link-color-base);
+}
+
+a:visited {
+  color: var(--link-color-visited);
+}
+
+button,
+input {
+  outline: var(--base-outline);
+  font-size: 1rem;
+}
+
+html,
+body,
+#app {
+  margin: 0;
+  padding: 0;
+  height: 100svh;
+}
