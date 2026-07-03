@@ -4,9 +4,27 @@ import PageFooter from './components/PageFooter.vue'
 </script>
 
 <template>
-  <PageHeader />
-  <RouterView />
-  <PageFooter />
+  <div id="app-wrapper">
+    <header>
+      <PageHeader />
+    </header>
+    <main id="app-main">
+      <RouterView />
+    </main>
+    <footer>
+      <PageFooter />
+    </footer>
+  </div>
 </template>
 
-<style scoped></style>
+<style scoped>
+#app-wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+}
+#app-main {
+  flex: 1;
+  padding: 1rem;
+}
+</style>
