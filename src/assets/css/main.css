@@ -10,7 +10,7 @@
 }
 
 input[type='text'] {
-  border: 2px solid var(--layer-auto);
+  border: 1px solid var(--layer-auto);
   border-radius: var(--btn-radius);
   background-color: var(--layer-auto);
   text-align: center;
@@ -18,14 +18,17 @@ input[type='text'] {
 }
 
 input[type='text'].invalid {
-  outline-color: #f05030 !important;
+  outline-color: var(--invalid-red) !important;
 }
 
 button,
 input {
-  outline: var(--base-outline);
+  /* outline: var(--base-outline); */
   font-size: 1rem;
-  transition: background-color 128ms ease-in-out;
+  transition:
+    background-color 128ms ease-in-out,
+    outline var(--base-transition-time) ease-in-out;
+  padding: 0.3rem 1rem !important;
 }
 
 button:hover {
@@ -37,7 +40,6 @@ button.primary {
   color: var(--btn-primary-text);
   border: 1px solid var(--btn-primary-bg);
   border-radius: var(--btn-radius);
-  padding: 0.3rem 1rem;
   box-shadow: 0 -3px 0 var(--focus-outline) inset;
 }
 
@@ -73,11 +75,15 @@ button.secondary {
   border: 1px solid var(--layer-auto);
   border-radius: var(--btn-radius);
   padding: 0 1rem;
+  box-shadow: 0 -3px 0 var(--layer-auto) inset;
 }
 
 button.secondary:hover {
-  background-color: var(--layer-0);
-  border-color: var(--layer-0);
+  background-color: var(--btn-primary-bg);
+  color: var(--btn-primary-text);
+  border: 1px solid var(--btn-primary-bg);
+  border-radius: var(--btn-radius);
+  box-shadow: 0 -3px 0 var(--focus-outline) inset;
 }
 
 * {

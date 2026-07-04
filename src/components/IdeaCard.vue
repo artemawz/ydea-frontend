@@ -61,13 +61,18 @@ h3 {
 
 #main {
   background-color: var(--layer-auto);
-  border: 2px solid var(--layer-auto);
-  border-radius: calc(var(--btn-radius) * 2);
+  border: 1px solid var(--layer-auto);
+  border-radius: var(--btn-radius);
   padding: 1rem;
   display: flex;
   flex-direction: column;
   gap: 0.5rem;
   max-width: 384px;
+  transition: border-color var(--base-transition-time) ease-in-out;
+}
+
+#main:hover {
+  border-color: var(--layer-3);
 }
 
 #main * {

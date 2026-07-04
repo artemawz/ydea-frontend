@@ -3,8 +3,12 @@
   --layer-auto: rgba(255, 255, 255, 0.04);
   --layer-0: #1f1f1f;
   --layer-1: #282828;
+  --layer-2: #313131;
+  --layer-3: #3a3a3a;
+  --layer-4: #434343;
   --text: white;
   --text-muted: rgba(255, 255, 255, 0.4);
+  --invalid-red: #e44f4f;
   --btn-radius: 0.25rem;
   --btn-primary-bg: #1348da;
   --btn-primary-shadow: #053793;
@@ -22,6 +26,7 @@
   --focus-outline: #053793;
   --link-color-base: #1348da;
   --link-color-visited: #1348da;
+  --base-transition-time: 128ms;
 }
 
 /* html.light {} */
