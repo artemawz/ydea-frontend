@@ -36,6 +36,7 @@ const ideaIsSaved = ref(true)
       </p>
     </div>
     <div id="all-buttons">
+      <button class="secondary">Details</button>
       <button
         class="primary"
         :class="{ positive: ideaIsSaved }"
@@ -44,10 +45,6 @@ const ideaIsSaved = ref(true)
         <!-- TODO: Implement post saving logic -->
         {{ ideaIsSaved ? 'Saved! Click to unsave' : 'Save' }}
       </button>
-      <div id="edit-buttons">
-        <button class="primary negative">Delete with code</button>
-        <button class="primary">Edit with code</button>
-      </div>
     </div>
   </div>
 </template>
