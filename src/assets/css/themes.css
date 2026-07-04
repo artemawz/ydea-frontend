@@ -6,12 +6,12 @@
   --text: white;
   --btn-primary-bg: #1348da;
   --btn-primary-text: white;
+  --btn-primary-radius: 0.25rem;
   --btn-secondary-bg: var(--layer-auto);
   --btn-secondary-text: white;
   --btn-secondary-border: white;
-  --focus-outline: #053793;
-  --btn-primary-radius: 0.25rem;
   --base-outline: 3px solid var(--layer-auto);
+  --focus-outline: #053793;
   --link-color-base: #1348da;
   --link-color-visited: #1348da;
 }
