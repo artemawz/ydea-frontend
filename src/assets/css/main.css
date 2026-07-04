@@ -9,39 +9,9 @@
   box-sizing: border-box;
 }
 
-button:hover {
-  cursor: pointer;
-}
-
-.btn-primary {
-  background-color: var(--btn-primary-bg);
-  color: var(--btn-primary-text);
-  border: 1px solid var(--btn-primary-bg);
-  border-radius: var(--btn-primary-radius);
-  padding: 0 1rem;
-  box-shadow: 0 -3px 0 var(--focus-outline) inset;
-}
-
-.btn-secondary {
-  background-color: var(--btn-secondary-bg);
-  color: var(--btn-secondary-text);
-  border: 1px solid var(--layer-auto);
-  border-radius: var(--btn-primary-radius);
-  padding: 0 1rem;
-}
-
-.btn-secondary:hover {
-  background-color: var(--layer-0);
-  border-color: var(--layer-0);
-}
-
-.btn-primary:hover {
-  background-color: var(--focus-outline);
-}
-
 input[type='text'] {
   border: 2px solid var(--layer-auto);
-  border-radius: var(--btn-primary-radius);
+  border-radius: var(--btn-radius);
   background-color: var(--layer-auto);
   text-align: center;
   color: var(--text);
@@ -49,6 +19,65 @@ input[type='text'] {
 
 input[type='text'].invalid {
   outline-color: #f05030 !important;
+}
+
+button,
+input {
+  outline: var(--base-outline);
+  font-size: 1rem;
+  transition: background-color 128ms ease-in-out;
+}
+
+button:hover {
+  cursor: pointer;
+}
+
+button.primary {
+  background-color: var(--btn-primary-bg);
+  color: var(--btn-primary-text);
+  border: 1px solid var(--btn-primary-bg);
+  border-radius: var(--btn-radius);
+  padding: 0.3rem 1rem;
+  box-shadow: 0 -3px 0 var(--focus-outline) inset;
+}
+
+button.primary:hover {
+  background-color: var(--btn-primary-shadow);
+}
+
+button.primary.positive {
+  background-color: var(--btn-primary-bg-positive);
+  color: var(--btn-primary-text-positive);
+  border-color: var(--btn-primary-bg-positive);
+  box-shadow: 0 -3px 0 var(--btn-primary-shadow-positive) inset;
+}
+
+button.primary.positive:hover {
+  background-color: var(--btn-primary-shadow-positive);
+}
+
+button.primary.negative {
+  background-color: var(--btn-primary-bg-negative);
+  color: var(--btn-primary-text-negative);
+  border-color: var(--btn-primary-bg-negative);
+  box-shadow: 0 -3px 0 var(--btn-primary-shadow-negative) inset;
+}
+
+button.primary.negative:hover {
+  background-color: var(--btn-primary-shadow-negative);
+}
+
+button.secondary {
+  background-color: var(--btn-secondary-bg);
+  color: var(--btn-secondary-text);
+  border: 1px solid var(--layer-auto);
+  border-radius: var(--btn-radius);
+  padding: 0 1rem;
+}
+
+button.secondary:hover {
+  background-color: var(--layer-0);
+  border-color: var(--layer-0);
 }
 
 * {
@@ -72,12 +101,6 @@ a {
 
 a:visited {
   color: var(--link-color-visited);
-}
-
-button,
-input {
-  outline: var(--base-outline);
-  font-size: 1rem;
 }
 
 html,

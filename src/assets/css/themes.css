@@ -4,9 +4,17 @@
   --layer-0: #1f1f1f;
   --layer-1: #282828;
   --text: white;
+  --text-muted: rgba(255, 255, 255, 0.4);
+  --btn-radius: 0.25rem;
   --btn-primary-bg: #1348da;
+  --btn-primary-shadow: #053793;
   --btn-primary-text: white;
-  --btn-primary-radius: 0.25rem;
+  --btn-primary-bg-positive: #33bd3a;
+  --btn-primary-shadow-positive: #08870f;
+  --btn-primary-text-positive: white;
+  --btn-primary-bg-negative: #e44f4f;
+  --btn-primary-shadow-negative: #a03434;
+  --btn-primary-text-negative: white;
   --btn-secondary-bg: var(--layer-auto);
   --btn-secondary-text: white;
   --btn-secondary-border: white;
