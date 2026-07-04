@@ -13,7 +13,7 @@ export interface Idea {
   postedAt: Date
   postedBy: string | null
   lastModifiedAt: Date
-  lastModifiedFrom: string | null
+  lastModifiedBy: string | null
   postedByDeveloper: boolean
   searchingForOtherDevelopers: boolean
 }

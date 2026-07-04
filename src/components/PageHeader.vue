@@ -25,14 +25,14 @@ function onSearch() {
         v-model="searchQuery"
         :class="{ invalid: !lastQueryValid }"
       />
-      <button id="header-search-btn" class="btn-secondary" @click="onSearch">Search</button>
+      <button id="header-search-btn" class="secondary" @click="onSearch">Search</button>
     </div>
     <div id="header-buttons">
-      <button class="btn-primary" @click="router.push('/create')">
+      <button class="primary" @click="router.push('/create')">
         I have an <span class="logo-like">ydea</span>!
       </button>
-      <button class="btn-primary" @click="router.push('/login')">Login</button>
-      <button class="btn-primary" @click="router.push('/register')">Register</button>
+      <button class="primary" @click="router.push('/login')">Login</button>
+      <button class="primary" @click="router.push('/register')">Register</button>
     </div>
   </div>
   <hr />
