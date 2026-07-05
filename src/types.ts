@@ -14,6 +14,5 @@ export interface Idea {
   postedBy: string | null
   lastModifiedAt: Date
   lastModifiedBy: string | null
-  postedByDeveloper: boolean
   searchingForOtherDevelopers: boolean
 }

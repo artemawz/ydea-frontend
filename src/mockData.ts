@@ -11,7 +11,6 @@ export const ideas: Idea[] = [
     postedBy: 'lena.dev',
     lastModifiedAt: new Date('2025-11-05T14:30:00Z'),
     lastModifiedBy: 'lena.dev',
-    postedByDeveloper: true,
     searchingForOtherDevelopers: true,
   },
   {
@@ -24,7 +23,6 @@ export const ideas: Idea[] = [
     postedBy: null,
     lastModifiedAt: new Date('2025-10-18T16:45:00Z'),
     lastModifiedBy: null,
-    postedByDeveloper: false,
     searchingForOtherDevelopers: true,
   },
   {
@@ -37,7 +35,6 @@ export const ideas: Idea[] = [
     postedBy: 'marc_k',
     lastModifiedAt: new Date('2026-01-10T11:20:00Z'),
     lastModifiedBy: 'marc_k',
-    postedByDeveloper: true,
     searchingForOtherDevelopers: false,
   },
   {
@@ -50,7 +47,6 @@ export const ideas: Idea[] = [
     postedBy: 'greenkitchen',
     lastModifiedAt: new Date('2025-12-01T19:30:00Z'),
     lastModifiedBy: 'greenkitchen',
-    postedByDeveloper: false,
     searchingForOtherDevelopers: true,
   },
   {
@@ -63,7 +59,6 @@ export const ideas: Idea[] = [
     postedBy: 'felix.oss',
     lastModifiedAt: new Date('2025-08-20T09:15:00Z'),
     lastModifiedBy: 'anna_r',
-    postedByDeveloper: true,
     searchingForOtherDevelopers: true,
   },
   {
@@ -76,7 +71,6 @@ export const ideas: Idea[] = [
     postedBy: null,
     lastModifiedAt: new Date('2026-01-05T07:45:00Z'),
     lastModifiedBy: null,
-    postedByDeveloper: false,
     searchingForOtherDevelopers: false,
   },
   {
@@ -89,7 +83,6 @@ export const ideas: Idea[] = [
     postedBy: 'sabine89',
     lastModifiedAt: new Date('2025-07-30T15:10:00Z'),
     lastModifiedBy: 'sabine89',
-    postedByDeveloper: false,
     searchingForOtherDevelopers: true,
   },
   {
@@ -102,7 +95,6 @@ export const ideas: Idea[] = [
     postedBy: 'devtom',
     lastModifiedAt: new Date('2025-12-19T13:40:00Z'),
     lastModifiedBy: 'devtom',
-    postedByDeveloper: true,
     searchingForOtherDevelopers: false,
   },
   {
@@ -115,7 +107,6 @@ export const ideas: Idea[] = [
     postedBy: 'juliak',
     lastModifiedAt: new Date('2025-05-03T08:05:00Z'),
     lastModifiedBy: 'juliak',
-    postedByDeveloper: true,
     searchingForOtherDevelopers: true,
   },
   {
@@ -128,7 +119,6 @@ export const ideas: Idea[] = [
     postedBy: null,
     lastModifiedAt: new Date('2026-02-14T09:00:00Z'),
     lastModifiedBy: null,
-    postedByDeveloper: false,
     searchingForOtherDevelopers: true,
   },
   {
@@ -141,7 +131,6 @@ export const ideas: Idea[] = [
     postedBy: 'qa_nina',
     lastModifiedAt: new Date('2025-04-19T11:30:00Z'),
     lastModifiedBy: 'qa_nina',
-    postedByDeveloper: true,
     searchingForOtherDevelopers: false,
   },
   {
@@ -154,7 +143,6 @@ export const ideas: Idea[] = [
     postedBy: 'freelancer_max',
     lastModifiedAt: new Date('2026-01-22T16:50:00Z'),
     lastModifiedBy: 'steuerberaterin_lisa',
-    postedByDeveloper: false,
     searchingForOtherDevelopers: true,
   },
 ] as const
